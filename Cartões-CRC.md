@@ -10,7 +10,7 @@ São cartões que representam as classes do código. Em cada cartão, são espec
 ![Locacao](https://github.com/arigsf/ProjetoFinal/assets/116013412/0e4c100d-15e2-4545-8690-d8b34cd0c0d5)
 ![Funcoes](https://github.com/arigsf/ProjetoFinal/assets/116013412/8453bad7-34b9-487b-9cfa-ff69a23ce452)
 
-Caso não consiga visualizar, clique abaixo.
+Caso não consiga visualizar, clique abaixo.<br>
 [Filme](https://github.com/arigsf/ProjetoFinal/assets/116013412/beadf25e-4aa6-4504-ab3d-c85a6a7188b7)
 [DVD](https://github.com/arigsf/ProjetoFinal/assets/116013412/1eb2c2c8-414f-40b2-8f71-5773938acc42)
 [Fita](https://github.com/arigsf/ProjetoFinal/assets/116013412/65d4d986-a5f1-4e38-82d1-061f0c6dcd16)
