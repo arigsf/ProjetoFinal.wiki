@@ -1,4 +1,5 @@
-Cartões CRC são cartões que representam as classes do código. Em cada cartão, são especificados o nome da classe e se ela é uma superclasse ou uma subclasse. Também são definidos o tipo da classe, as suas responsabilidades e sua colaboração com alguma outra classe. Abaixo, encontram-se os cartões CRC do CineAluguel.
+# Cartões CRC
+São cartões que representam as classes do código. Em cada cartão, são especificados o nome da classe e se ela é uma superclasse ou uma subclasse. Também são definidos o tipo da classe, as suas responsabilidades e sua colaboração com alguma outra classe. Abaixo, encontram-se os cartões CRC do CineAluguel.
 
 ![Filme](https://github.com/arigsf/ProjetoFinal/assets/116013412/beadf25e-4aa6-4504-ab3d-c85a6a7188b7)
 ![DVD](https://github.com/arigsf/ProjetoFinal/assets/116013412/1eb2c2c8-414f-40b2-8f71-5773938acc42)
