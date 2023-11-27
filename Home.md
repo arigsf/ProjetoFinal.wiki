@@ -1,1 +1,1 @@
-Welcome to the ProjetoFinal wiki!
+Seja bem vindo ao projeto CineAluguel!
