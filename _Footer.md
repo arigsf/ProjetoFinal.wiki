@@ -1,1 +1,0 @@
-**Seja bem vindo ao projeto CineAluguel!**
