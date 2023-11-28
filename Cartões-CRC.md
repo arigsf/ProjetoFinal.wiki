@@ -7,7 +7,8 @@ São cartões que representam as classes do código. Em cada cartão, são espec
 ![Estoque](https://github.com/arigsf/ProjetoFinal/assets/116013412/d74b684a-a22d-4aad-8f48-c66c0387794b)
 ![Cliente](https://github.com/arigsf/ProjetoFinal/assets/116013412/d6701df3-4320-41f5-a266-44d19cb98a60)
 ![CadastroCliente](https://github.com/arigsf/ProjetoFinal/assets/116013412/42fe257b-60d5-4f14-9c65-8545a8766ee3)
-![Locacao](https://github.com/arigsf/ProjetoFinal/assets/116013412/0e4c100d-15e2-4545-8690-d8b34cd0c0d5)
+![Locacao](https://github.com/arigsf/ProjetoFinal/assets/116013412/ac987d25-b48a-45a3-a048-3b39c0e9c1a6)
+![Financeiro](https://github.com/arigsf/ProjetoFinal/assets/116013412/47e38b9f-0793-4066-98d4-aea20ee65368)
 ![Sistema](https://github.com/arigsf/ProjetoFinal/assets/116013412/75cdd0b1-79b2-499d-8ba2-2130344d477b)
 
 Caso não consiga visualizar, clique abaixo.<br>
@@ -17,6 +18,6 @@ Caso não consiga visualizar, clique abaixo.<br>
 [Estoque](https://github.com/arigsf/ProjetoFinal/assets/116013412/d74b684a-a22d-4aad-8f48-c66c0387794b) - 
 [Cliente](https://github.com/arigsf/ProjetoFinal/assets/116013412/d6701df3-4320-41f5-a266-44d19cb98a60) - 
 [CadastroCliente](https://github.com/arigsf/ProjetoFinal/assets/116013412/42fe257b-60d5-4f14-9c65-8545a8766ee3) - 
-[Locacao](https://github.com/arigsf/ProjetoFinal/assets/116013412/0e4c100d-15e2-4545-8690-d8b34cd0c0d5) - 
-[Funcoes](https://github.com/arigsf/ProjetoFinal/assets/116013412/8453bad7-34b9-487b-9cfa-ff69a23ce452) - 
+[Locacao](https://github.com/arigsf/ProjetoFinal/assets/116013412/ac987d25-b48a-45a3-a048-3b39c0e9c1a6) - 
+[Financeiro](https://github.com/arigsf/ProjetoFinal/assets/116013412/47e38b9f-0793-4066-98d4-aea20ee65368) - 
 [Sistema](https://github.com/arigsf/ProjetoFinal/assets/116013412/75cdd0b1-79b2-499d-8ba2-2130344d477b)
