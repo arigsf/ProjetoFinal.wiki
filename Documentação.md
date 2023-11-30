@@ -1,2 +1,2 @@
 ### Documentação
-Abaixo, encontra-se o link da documentação gerada pelo Doxygen, a mesma disponível na pasta docs da branch principal.
+A documentação gerada pelo Doxygen a partir dos comentários dispostos no código se encontram na pasta docs da branch principal. Em `docs/html/index.html`, encontra-se a página inicial do site. Em `docs/latex`, encotra-se os arquivos formatados para esse tipo de linguagem. E em `docs/rtf/refman.rtf`, encontra-se o arquivo em formato rtf da documentação.
